@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navbar Example</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f5f7fb;
+            color: #333;
+        }
+
+        .navbar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 12px 24px;
+            background: #1f2937;
+            color: #fff;
+            gap: 16px;
+        }
+
+        .navbar .brand {
+            font-size: 2px;
+            font-weight: 700;
+        }
+
+        .navbar .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 18px;
+        }
+
+        .navbar a {
+            color: #f8fafc;
+            text-decoration: none;
+            font-size: 0.95rem;
+        }
+
+        .navbar a:hover {
+            color: #93c5fd;
+        }
+
+        .navbar .search-form {
+            flex: 1;
+            max-width: 420px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .navbar .search input {
+            width: 100%;
+            padding: 8px 12px;
+            border-radius: 999px;
+            border: 1px solid #475569;
+            background: #0f172a;
+            color: #fff;
+        }
+
+        .navbar .search input::placeholder {
+            color: #939598;
+        }
+       .img{
+            display: flex;
+            flex-direction: row-reverse;
+            gap: 24px;
+            padding: 24px;
+            background-color: #1f2937;
+            color: #f5f7fb;
+            align-items: center;
+        }
+
+        .text-block {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .img img {
+            max-width: 60%;
+            height: 800px;
+            border-radius: 12px;
+            object-fit: cover;
+        }
+
+        .img p{
+            margin: 0;
+            font-size: 1rem;
+            align-items: center;
+        }
+        .img p:hover{
+            font-size: 40px;
+            color: #16effe;
+            transition: font-size 5s ease, color 5s ease;
+        }
+        
+        .p1{
+            margin: 0;
+            font-size: 50px;
+            font-weight: 700;
+            text-transform: uppercase;   
+            align-items: center;
+        }
+        .p1:hover{
+            color: #e4941b;
+            transition: color 3s ease;
+        }
+
+        .next {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 24px;
+            padding: 32px 24px;
+            background: #1f232e;
+        }
+
+        .next h2 {
+            margin-top: 0;
+            font-size: 1.4rem;
+            color: #ffffff;
+        }
+
+        .details,
+        .form-card {
+            background: #1f2937;
+            padding: 20px;
+            border-radius: 16px;
+            box-shadow: 0 18px 35px rgba(15, 23, 42, 0.08);
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th,
+        td {
+            padding: 14px 12px;
+            border-bottom: 1px solid #e5e7eb;
+            text-align: left;
+            color: white;
+        }
+
+        th {
+            background: #1e262e;
+            color: #ffffff;
+            font-weight: 700;
+        }
+
+        tr:last-child td {
+            border-bottom: none;
+        }
+
+        .form-card label {
+            display: block;
+            margin-top: 16px;
+            margin-bottom: 8px;
+            color: #ffffff;
+            font-weight: 600;
+        }
+
+        .form-card input,
+        .form-card textarea {
+            width: 100%;
+            padding: 12px 14px;
+            border: 1px solid #ffffff;
+            border-radius: 12px;
+            font-size: 0.95rem;
+            background: #1a242d;
+            color: #ffffff;
+            box-sizing: border-box;
+        }
+
+        .form-card button {
+            margin-top: 18px;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 12px;
+            background: #1d263a;
+            color: white;
+            font-size: 1rem;
+            cursor: pointer;
+        }
+
+        .form-card button:hover {
+            background: #1d4ed8;
+        }
+       
+    </style>
+</head>
+<body>
+    <div class="navbar">
+        <div class="brand">
+            <a href="">Home</a>
+        </div>
+        <div class="search">
+            <form>
+                <input type="search" name="q" placeholder="Search...">
+            </form>
+        </div>
+        <div class="nav-links">
+            <a href="#features">Features</a>
+            <a href="#supports">Supports</a>
+            <a href="#help">Help</a>
+        </div>
+    </div>
+    <div class="img">
+        <img src="img4.jpg" alt="bike image">
+        <div class="text-block">
+            <div class="p1">gt 650</div>
+            <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Repellat, ducimus a optio omnis nemo dignissimos tempora sunt ad eum. Optio?</p>
+        </div>
+    </div>
+
+    <section class="next">
+        <div class="details">
+            <h2>Product Details</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Feature</th>
+                        <th>Description</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Model</td>
+                        <td>GT 650</td>
+                    </tr>
+                    <tr>
+                        <td>Engine</td>
+                        <td>650cc twin-cylinder</td>
+                    </tr>
+                    <tr>
+                        <td>Top Speed</td>
+                        <td>220 km/h</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="form-card">
+            <h2>Contact Form</h2>
+            <form>
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" placeholder="Your name">
+
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="Your email">
+
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="4" placeholder="Your message"></textarea>
+
+                <button type="submit">Submit</button>
+            </form>
+        </div>
+    </section>
+</body>
+</html>
